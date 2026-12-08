@@ -65,12 +65,11 @@ public:
 };
 
 int main() {
-    Manager m;
-
-    m.getManager();
-
-    cout << "\nManager Details\n";
-    m.displayManager();
-
-    return 0;
-}
+   manager m1;
+   m1.manager_name="Rudra";
+   m1.Id="101";
+   m1.age="25";
+   m1.salary="60000";
+   m1.department="IT"
+   return 0;
+  }
